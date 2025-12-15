@@ -1,0 +1,50 @@
+
+================================================================================
+Overall by Participant Type
+================================================================================
+,beta,beta,beta,beta,beta,beta,epsilon,epsilon,epsilon,epsilon,epsilon,epsilon,c,c,c,c,c,c,best_bic,best_bic,best_bic,best_bic,best_bic,aic_softmax,aic_softmax,aic_softmax,bic_softmax,bic_softmax,bic_softmax,bic_ucb,bic_ucb,bic_ucb
+,mean,median,std,min,max,count,mean,median,std,min,max,count,mean,median,std,min,max,count,mean,median,std,min,max,mean,median,std,mean,median,std,mean,median,std
+participant_type,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,,
+human,24.468,8.011,34.556,0.01,100.0,58,0.644,0.822,0.366,0.012,0.99,58,1.669,0.31,3.044,0.01,10.0,58,263.127,309.767,108.434,8.364,364.967,279.111,319.948,96.75,281.716,322.553,96.75,15238.015,10226.857,19436.306
+llm,4.093,1.255,5.726,0.659,15.268,8,0.331,0.108,0.41,0.06,0.99,8,0.097,0.01,0.245,0.01,0.703,8,153.82,93.96,114.108,60.403,341.436,217.482,190.558,81.876,220.087,193.163,81.876,4609.318,865.46,5554.247
+
+
+================================================================================
+LLM by Model
+================================================================================
+,beta,beta,beta,beta,epsilon,epsilon,epsilon,epsilon,c,c,c,c,temperature,temperature,thinking
+,mean,median,std,count,mean,median,std,count,mean,median,std,count,mean,std,sum
+model_name,,,,,,,,,,,,,,,
+claude-haiku-4-5,9.009,11.1,7.526,3,0.68,0.99,0.537,3,0.241,0.01,0.4,3,0.667,0.577,0
+claude-opus-4-5,1.216,1.216,0.143,2,0.09,0.09,0.008,2,0.01,0.01,0.0,2,0.5,0.707,0
+claude-sonnet-4-5,1.096,1.193,0.297,3,0.144,0.12,0.075,3,0.01,0.01,0.0,3,0.667,0.577,2
+
+
+================================================================================
+LLM by Thinking Status
+================================================================================
+,beta,beta,beta,beta,epsilon,epsilon,epsilon,epsilon,c,c,c,c
+,mean,median,std,count,mean,median,std,count,mean,median,std,count
+thinking,,,,,,,,,,,,
+False,5.132,1.325,6.38,6,0.39,0.108,0.465,6,0.125,0.01,0.283,6
+True,0.978,0.978,0.305,2,0.156,0.156,0.102,2,0.01,0.01,0.0,2
+
+
+================================================================================
+By Best Fitting Model
+================================================================================
+,beta,beta,beta,beta,epsilon,epsilon,epsilon,epsilon,c,c,c,c
+,mean,median,std,count,mean,median,std,count,mean,median,std,count
+best_model,,,,,,,,,,,,
+epsilon_greedy,28.31,2.901,42.591,36,0.436,0.246,0.375,36,1.819,1.0,3.088,36
+softmax,14.423,11.404,12.55,30,0.81,0.942,0.28,30,1.07,0.01,2.645,30
+
+
+================================================================================
+Model Selection Cross-tabulation
+================================================================================
+participant_type,epsilon_greedy,softmax,All
+human,30,28,58
+llm,6,2,8
+All,36,30,66
+
